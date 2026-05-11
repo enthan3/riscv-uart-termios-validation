@@ -1,4 +1,4 @@
-# UART Termios Test Program
+# RISC-V UART Termios Validation Utility
 
 This project implements a Linux user-space UART test program using the POSIX `termios` API.
 
